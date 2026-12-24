@@ -1,0 +1,16 @@
+flask>=3.0.3,<4
+flask-sqlalchemy>=3.1.1
+flask-login>=0.6.3
+flask-wtf>=1.2.1
+wtforms>=3.1.2
+ultralytics>=8.3.0
+torch>=2.5.0
+torchvision>=0.20.0
+opencv-python-headless>=4.10.0.84
+numpy>=2.0,<3
+pillow>=10.4.0
+werkzeug>=3.0.4,<4
+apscheduler>=3.10.4
+pyttsx3>=2.90
+email-validator>=2.2.0
+python-dotenv>=1.0.1
